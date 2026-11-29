@@ -1,0 +1,40 @@
+.app {
+    max-width: 700px;
+    margin: 2rem auto;
+    font-family: system-ui, sans-serif;
+    padding: 0 1rem;
+}
+.card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.tasks {
+    list-style: none;
+    padding: 0;
+}
+.task {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #eee;
+    padding: 0.5rem 0;
+}
+.error {
+    color: #c00;
+}
+button {
+    margin-right: 0.5rem;
+    cursor: pointer;
+}
+pre {
+    background: #111;
+    color: #0f0;
+    padding: 0.5rem;
+    max-height: 200px;
+    overflow: auto;
+    font-size: 12px;
+}
